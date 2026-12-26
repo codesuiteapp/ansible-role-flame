@@ -1,5 +1,14 @@
-# Ansible Role: Flame
+# Flame
 
-## Deployment notes
+서비스 링크를 관리하는 Flame 대시보드를 배포합니다.
 
-Requires community.docker >= 3.6 and the Docker Compose v2 CLI plugin. The module uses Docker CLI discovery instead of docker_compose_bin. Provision the external network first if use_dkr_net is enabled. The role reconciles the project without running compose down.
+중지 핸들러의 대상 경로를 `flame_home`으로 바로잡아 Loki와 분리했습니다.
+
+## 사용 가이드
+
+1. [설치와 첫 실행](docs/getting-started.md)
+2. [주요 설정과 기본값](docs/configuration.md)
+3. [업그레이드와 복구](docs/upgrade.md)
+4. [문제 해결](docs/troubleshooting.md)
+
+[기본값](defaults/main.yml) · [실행 작업](tasks/main.yml) · [이슈](https://github.com/codesuiteapp/ansible-role-flame/issues) · [라이선스](LICENSE)
