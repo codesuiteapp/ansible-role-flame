@@ -4,6 +4,8 @@
 
 중지 핸들러의 대상 경로를 `flame_home`으로 바로잡아 Loki와 분리했습니다.
 
+[전체 Ansible Role 목록과 사용 가이드](https://github.com/codesuiteapp/ansible-roles/blob/main/docs/roles.md)
+
 ## 사용 가이드
 
 1. [설치와 첫 실행](docs/getting-started.md)
